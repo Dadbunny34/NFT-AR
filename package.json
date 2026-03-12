@@ -1,0 +1,40 @@
+{
+  "name": "nft-ar-mask-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "next": "^14.1.0",
+    "@solana/wallet-adapter-react": "^0.15.35",
+    "@solana/wallet-adapter-react-ui": "^0.9.39",
+    "@solana/wallet-adapter-wallets": "^0.19.29",
+    "@solana/web3.js": "^1.91.0",
+    "@metaplex-foundation/js": "^0.20.1",
+    "three": "^0.165.0",
+    "@react-three/fiber": "_8.15.13",
+    "@react-three/drei": "^9.107.0",
+    "@mediapipe/tasks-vision": "^0.10.8",
+    "tailwindcss": "^3.4.1",
+    "clsx": "^2.1.1",
+    "@fal-ai/client": "^1.1.1",
+    "pino": "^8.17.2",
+    "pino-pretty": "^10.3.1",
+    "lucide-react": "^0.292.0",
+    "zustand": "^4.4.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.6",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.33"
+  }
+}
