@@ -1,0 +1,15 @@
+{
+  "name": "repo-scanner",
+  "version": "1.0.0",
+  "description": "Repository scanning tool for errors, mismatches, and bugs",
+  "main": "src/index.js",
+  "bin": {
+    "repo-scanner": "./bin/scanner.js"
+  },
+  "scripts": {
+    "scan": "node bin/scanner.js",
+    "test": "node tests/scanner.test.js"
+  },
+  "keywords": ["scanner", "linting", "bugs", "errors"],
+  "license": "MIT"
+}
